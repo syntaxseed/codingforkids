@@ -78,6 +78,8 @@ Light reading skills required.
   - Pre-Reader Courses E & F.
   - MineCraft Hour Of Code - https://code.org/minecraft (grades 2+).
 
+- **easycode** - https://easycode.es/ (English: https://easycode.es/en/). Free.
+
 - **Rabbids Coding** - https://register.ubisoft.com/rabbids-coding/
   - TODO - details.
 
