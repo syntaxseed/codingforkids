@@ -107,6 +107,11 @@ Light reading skills required.
   - You can preview it anonymously.
   - DON'T use 3rd party sign in, because the delete account and reset progress don't seem to work. Says wrong password.
 
+- **Code Quest by Airbotix** - https://airbotix.ai/products/code-quest. Free.
+  - 3D browser game: program a hero through each level.
+  - Classic mode (ages 10+) uses real typed Python; Junior mode (ages 4+) uses arrow blocks with read-aloud, no reading needed.
+  - Text hints and a "see answer" button on each level. No sign-up, no ads, nothing to buy.
+
 - **Fruit Bots** - http://www.fruitbots.com/. Free.
   - Coding sandbox for Python, Javascript, Ruby &amp; Lua.
   - Write a bot that competes to find fruit on a grid against an oponent.
